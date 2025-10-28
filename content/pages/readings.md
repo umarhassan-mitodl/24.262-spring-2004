@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides bibliographic citations for course readings.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -38,7 +36,7 @@ Tomas, Vincent, ed. _Creativity in the Arts_. Englewood Cliffs, NJ: Prentice-H
 
 Damasio, Antonio R. _Looking for Spinoza: Joy, Sorrow, and the Feeling Brain_. 1st ed. Orlando, Fla.: Harcourt, 2003. ISBN: 0151005575.
 
-Minsky, Marvin. _The Emotion Machine_. [Download](http://web.media.mit.edu/~minsky/) a version of this work from the MIT Media Lab.
+Minsky, Marvin. _The Emotion Machine_. {{% resource_link "42ee3005-e6c8-43dc-8561-874fc79ca8dc" "Download" %}} a version of this work from the MIT Media Lab.
 
 Picard, Rosalind W. _Affective Computing_. Cambridge, Mass.: MIT Press, 1997. ISBN: 0262661152.
 
